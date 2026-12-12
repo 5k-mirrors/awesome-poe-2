@@ -37,3 +37,4 @@
 ## Guides
 
 - [Mobalytics Guides](https://mobalytics.gg/poe-2/guides) - Guides from acclaimed PoE 2 creators.
+- [PoE Atlas Planner Builds](https://poeatlasplanner.com/poe2/builds) - PoE 2 builds by class and ascendancy, with stage-specific passive trees for Cyclone Duelist and Poison Pathfinder.
