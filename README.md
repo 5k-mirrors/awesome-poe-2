@@ -25,6 +25,7 @@
 - [Craft of Exile](https://www.craftofexile.com/?game=poe2) - Crafting resources.
 - [Divine View](https://divineview.app/) - Loot filter editor.
 - [Filter Forge](https://filter-forge.com/) - Kanban item filter editor.
+- [PoE2LootFilter](https://poe2lootfilter.app/) - Loot filter generator with adjustable strictness and currency tiers.
 
 ## Apps
 
