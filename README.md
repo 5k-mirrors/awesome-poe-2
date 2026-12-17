@@ -33,6 +33,7 @@
 - [PoE Live Search Manager](https://github.com/5k-mirrors/poe-live-search-manager) - App to manage multiple live searches, get notifications, and send whispers without leaving the game.
 - [Arevtur](https://github.com/mahhov/arevtur) - Grear upgrades and in-game tools.
 - [Sidekick](https://sidekick-poe.github.io/) - Overlay to check prices and map mods.
+- [Exile's Augury](https://github.com/Luke-JB-92/Exiles-Augury) - Desktop app that compares a character with a build guide, ranks gear upgrades and judges items copied in game.
 
 ## Guides
 
