@@ -25,6 +25,7 @@
 - [Craft of Exile](https://www.craftofexile.com/?game=poe2) - Crafting resources.
 - [Divine View](https://divineview.app/) - Loot filter editor.
 - [Filter Forge](https://filter-forge.com/) - Kanban item filter editor.
+- [PoE2 Budget — PoE2 trade search filter builder](https://poe2budget.com/poe2-trade-search) - Free browser tool that turns copied Path of Exile 2 item text into editable official trade-search filters, with no price data source or account needed.
 
 ## Apps
 
