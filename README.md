@@ -24,6 +24,7 @@
 - [PoE 2 Skills](https://poe2skills.com/) - Skill planner.
 - [Craft of Exile](https://www.craftofexile.com/?game=poe2) - Crafting resources.
 - [Divine View](https://divineview.app/) - Loot filter editor.
+- [exile-mcp](https://github.com/grayslawson/exile-mcp) - Open-source MCP server and CLI for Path of Exile 2 crafting math, Trade2 pricing, PoB2 audits, and waystone regexes.
 - [Filter Forge](https://filter-forge.com/) - Kanban item filter editor.
 
 ## Apps
