@@ -28,6 +28,7 @@
 
 ## Apps
 
+- [Exile Loom](https://github.com/Clarke-Projects/exile-loom) - Native Linux build planner with gear and skill editing, build-derived stash and vendor regex, loot filters, and local MCP.
 - [Path of Building](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) - Character planner.
 - [Exiled Exchange 2](https://github.com/Kvan7/Exiled-Exchange-2) - Overlay for price checking (formerly Awakened PoE Trade).
 - [PoE Live Search Manager](https://github.com/5k-mirrors/poe-live-search-manager) - App to manage multiple live searches, get notifications, and send whispers without leaving the game.
