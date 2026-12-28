@@ -33,7 +33,7 @@
 - [PoE Live Search Manager](https://github.com/5k-mirrors/poe-live-search-manager) - App to manage multiple live searches, get notifications, and send whispers without leaving the game.
 - [Arevtur](https://github.com/mahhov/arevtur) - Grear upgrades and in-game tools.
 - [Sidekick](https://sidekick-poe.github.io/) - Overlay to check prices and map mods.
-- [Path of Assistant](https://github.com/ariftahab/path-of-assistant) - Desktop app and overlay for AI build chat, item comparison with Path of Building 2, gear, gem, rune and passive tree upgrades, stash screenshots, and trade searches.
+- [Path of Assistant](https://github.com/ariftahab/path-of-assistant) - Desktop app and overlay for AI chat about the game and imported builds, item comparison with Path of Building 2, gear, gem, rune and passive tree upgrades, stash screenshots, and trade searches.
 
 ## Guides
 
