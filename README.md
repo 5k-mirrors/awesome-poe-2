@@ -25,6 +25,7 @@
 - [Craft of Exile](https://www.craftofexile.com/?game=poe2) - Crafting resources.
 - [Divine View](https://divineview.app/) - Loot filter editor.
 - [Filter Forge](https://filter-forge.com/) - Kanban item filter editor.
+- [Raigulus](https://raigulus.github.io/path-of-exile-2/server-status/) - PoE 2 incident notices and maintenance windows in local time.
 
 ## Apps
 
